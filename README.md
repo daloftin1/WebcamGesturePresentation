@@ -119,4 +119,58 @@ On the actual two-monitor Windows desktop, the Google Slides target was verified
 
 ## Optional legacy desktop PowerPoint mode
 
+Project Milestone Progression
+
+Milestone 1 – Project Proposal
+
+Identified the need for hands-free presentation navigation.
+
+Proposed a webcam-based hand gesture recognition system.
+
+Established the initial project goals and interaction requirements.
+
+Milestone 2 – Design and Prototyping
+
+Created a paper prototype of the proposed system.
+
+Designed gesture-based interactions for navigating presentation slides.
+
+Explored interface layout, usability, and visual feedback.
+
+Milestone 3 – Functional Prototype
+
+Implemented real-time webcam capture using OpenCV.
+
+Integrated MediaPipe for hand tracking.
+
+Developed horizontal swipe recognition and keyboard-based slide navigation.
+
+Identified challenges involving gesture accuracy and presentation window focus.
+
+Milestone 4 – Final Implementation
+
+Implemented an improved interactive dashboard with real-time visual feedback.
+
+Added Start, Pause, Focus Slides, and Exit controls.
+
+Improved gesture recognition through cooldowns, movement filtering, and rearming.
+
+Implemented Windows window targeting and dual-monitor support.
+
+Supported Google Slides and PowerPoint for the web.
+
+Added 23 automated tests, diagnostic tools, and troubleshooting documentation.
+
+Recorded the final project demonstration.
+
+Project Team
+
+Darwin Loftin
+
+Gage Zangs
+
+Tawanda
+
+University of Nebraska Omaha — Human-Computer Interaction, Fall 2026.
+
 The existing Windows COM controller is preserved for compatibility, but is not needed for Google Slides or generic keyboard control. It is only selected explicitly with `--control powerpoint`. It binds to one running slideshow, skips hidden slides, respects normal slide ranges, clamps boundaries and verifies slide indexes. Named custom shows are rejected. Actual desktop COM navigation has not been verified on this PC because desktop PowerPoint is not installed. `check_powerpoint.py` and its optional `--test-navigation` flag are for that mode only.
